@@ -1,0 +1,2 @@
+# CodeWars-Sort-rectangles-and-circles-by-area-II-7-kyu---Passed
+In this kata you will be given a sequence of the dimensions of rectangles ( sequence with width and length ) and circles ( radius - just a number ). Your task is to return a new sequence of dimensions, sorted ascending by area.
